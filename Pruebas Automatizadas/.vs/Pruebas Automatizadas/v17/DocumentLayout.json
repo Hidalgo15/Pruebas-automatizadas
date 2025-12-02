@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8A4622-6988-4108-8C57-C2EC13880051}|Pruebas Automatizadas\\Pruebas Automatizadas.csproj|c:\\users\\emmanuel perez\\documents\\programacion iii parte 3\\tareas indivuales\\codigo prueba automatizada\\pruebas automatizadas\\pruebas automatizadas\\navegacionagente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8A4622-6988-4108-8C57-C2EC13880051}|Pruebas Automatizadas\\Pruebas Automatizadas.csproj|solutionrelative:pruebas automatizadas\\navegacionagente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8A4622-6988-4108-8C57-C2EC13880051}|Pruebas Automatizadas\\Pruebas Automatizadas.csproj|c:\\users\\emmanuel perez\\documents\\programacion iii parte 3\\tareas indivuales\\codigo prueba automatizada\\pruebas automatizadas\\pruebas automatizadas\\pruebaslogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8A4622-6988-4108-8C57-C2EC13880051}|Pruebas Automatizadas\\Pruebas Automatizadas.csproj|solutionrelative:pruebas automatizadas\\pruebaslogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8A4622-6988-4108-8C57-C2EC13880051}|Pruebas Automatizadas\\Pruebas Automatizadas.csproj|c:\\users\\emmanuel perez\\documents\\programacion iii parte 3\\tareas indivuales\\codigo prueba automatizada\\pruebas automatizadas\\pruebas automatizadas\\crearmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8A4622-6988-4108-8C57-C2EC13880051}|Pruebas Automatizadas\\Pruebas Automatizadas.csproj|solutionrelative:pruebas automatizadas\\crearmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A8A4622-6988-4108-8C57-C2EC13880051}|Pruebas Automatizadas\\Pruebas Automatizadas.csproj|c:\\users\\emmanuel perez\\documents\\programacion iii parte 3\\tareas indivuales\\codigo prueba automatizada\\pruebas automatizadas\\pruebas automatizadas\\eliminarmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A8A4622-6988-4108-8C57-C2EC13880051}|Pruebas Automatizadas\\Pruebas Automatizadas.csproj|solutionrelative:pruebas automatizadas\\eliminarmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1294,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavegacionAgente.cs",
+              "DocumentMoniker": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\Pruebas Automatizadas\\NavegacionAgente.cs",
+              "RelativeDocumentMoniker": "Pruebas Automatizadas\\NavegacionAgente.cs",
+              "ToolTip": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\Pruebas Automatizadas\\NavegacionAgente.cs",
+              "RelativeToolTip": "Pruebas Automatizadas\\NavegacionAgente.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAuwL4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:45:15.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EliminarMulta.cs",
+              "DocumentMoniker": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\Pruebas Automatizadas\\EliminarMulta.cs",
+              "RelativeDocumentMoniker": "Pruebas Automatizadas\\EliminarMulta.cs",
+              "ToolTip": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\Pruebas Automatizadas\\EliminarMulta.cs",
+              "RelativeToolTip": "Pruebas Automatizadas\\EliminarMulta.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:20:23.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrearMulta.cs",
+              "DocumentMoniker": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\Pruebas Automatizadas\\CrearMulta.cs",
+              "RelativeDocumentMoniker": "Pruebas Automatizadas\\CrearMulta.cs",
+              "ToolTip": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\Pruebas Automatizadas\\CrearMulta.cs",
+              "RelativeToolTip": "Pruebas Automatizadas\\CrearMulta.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAkwE8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:30:48.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PruebasLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\Pruebas Automatizadas\\PruebasLogin.cs",
+              "RelativeDocumentMoniker": "Pruebas Automatizadas\\PruebasLogin.cs",
+              "ToolTip": "C:\\Users\\Emmanuel Perez\\Documents\\Programacion III parte 3\\Tareas Indivuales\\Codigo Prueba Automatizada\\Pruebas Automatizadas\\Pruebas Automatizadas\\PruebasLogin.cs",
+              "RelativeToolTip": "Pruebas Automatizadas\\PruebasLogin.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowHMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:10:41.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
